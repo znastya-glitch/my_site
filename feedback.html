@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обращения — Персональный сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Захарова Анастасия Алексеевна</h1>
+            <p>Веб-разработчик, студент. Сначала "потом", потом "сейчас", в итоге - готово.</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul class="nav-list" id="main-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="resume.html">Резюме</a></li>
+                <li><a href="hobby.html">Хобби</a></li>
+                <li><a href="gallery.html">Фотографии</a></li>
+                <li><a href="feedback.html" class="active">Обращения</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="card">
+            <h2>Написать обращение</h2>
+            <form id="feedback-form">
+                <div class="form-group">
+                    <label for="username">Ваше имя:</label>
+                    <input type="text" id="username" name="username" required placeholder="Введите ваше имя">
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение:</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Текст вашего обращения..."></textarea>
+                </div>
+                <button type="submit" class="btn">Отправить сообщение</button>
+            </form>
+            <p id="form-status" style="margin-top: 15px; font-weight: bold;"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Анастасия Алексеевна | Email: z.nastya@gmail.com | Тел: +7 (800) 555-55-35</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная — Персональный сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Захарова Анастасия Алексеевна</h1>
+            <p>Веб-разработчик, студент. Сначала "потом", потом "сейчас", в итоге - готово.</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul class="nav-list" id="main-menu">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="resume.html">Резюме</a></li>
+                <li><a href="hobby.html">Хобби</a></li>
+                <li><a href="gallery.html">Фотографии</a></li>
+                <li><a href="feedback.html">Обращения</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="card">
+            <h2>Добро пожаловать!</h2>
+            <p>Привет! Это мой личный сайт-портфолио. Здесь вы можете узнать о моих профессиональных навыках, увлечениях, посмотреть фотографии и оставить мне сообщение.</p>
+        </section>
+
+        <section class="card">
+            <h2>Последние новости</h2>
+            <!-- Сюда JS загрузит новости из файла news.txt -->
+            <div id="news-container">Загрузка новостей...</div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Анастасия Алексеевна | Email: z.nastya@gmail.com | Тел: +7 (800) 555-55-35</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

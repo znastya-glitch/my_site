@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фотографии — Персональный сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Захарова Анастасия Алексеевна</h1>
+            <p>Веб-разработчик, студент. Сначала "потом", потом "сейчас", в итоге - готово.</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul class="nav-list" id="main-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="resume.html">Резюме</a></li>
+                <li><a href="hobby.html">Хобби</a></li>
+                <li><a href="gallery.html" class="active">Фотографии</a></li>
+                <li><a href="feedback.html">Обращения</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="card">
+            <h2>Мои фотографии</h2>
+            <div class="slider-container">
+                <img src="img/Фото 1.jpg" class="slide active" alt="Фото 1">
+                <img src="img/Фото 2.jpg" class="slide" alt="Фото 2">
+                <img src="img/Фото 3.jpg" class="slide" alt="Фото 3">
+                <img src="img/Фото 4.jpg" class="slide" alt="Фото 4">
+                <img src="img/Фото 5.jpg" class="slide" alt="Фото 5">
+                <img src="img/Фото 6.jpg" class="slide" alt="Фото 6">
+                <img src="img/Фото 7.jpg" class="slide" alt="Фото 7">
+                <img src="img/Фото 8.jpg" class="slide" alt="Фото 8">
+                <img src="img/Фото 9.jpg" class="slide" alt="Фото 9">
+                
+                <button class="slider-btn prev" id="prev-slide">&#10094;</button>
+                <button class="slider-btn next" id="next-slide">&#10095;</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Анастасия Алексеевна | Email: z.nastya@gmail.com | Тел: +7 (800) 555-55-35</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
